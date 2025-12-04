@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<library_catalog>
+    <book author="A" id="xml1" isbn="I" price="100.0" restricted="false">XML Book</book>
+</library_catalog>
